@@ -1,0 +1,38 @@
+[
+  {
+    "id": 6104980,
+    "name": "شامپو بدن کرمی هلو و انبه کامان 500 میلی لیتر",
+    "permalink": "https://mosbatesabz.com/product/comeon-deodorant-body-wash/",
+    "type": "simple",
+    "is_in_stock": true,
+    "is_purchasable": true,
+    "on_sale": true,
+    "average_rating": "0",
+    "review_count": 0,
+    "prices": {
+      "price": "780500",
+      "regular_price": "988000",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_minor_unit": 0
+    }
+  },
+  {
+    "id": 6097233,
+    "name": "شامپو بدن ضد قارچ سیکلوپیروکس اولامین 1 درصد ایروکس 200 میلی لیتر",
+    "permalink": "https://mosbatesabz.com/product/irox-ciclopirox-olamine-1-body-shampoo/",
+    "type": "simple",
+    "is_in_stock": true,
+    "is_purchasable": true,
+    "on_sale": true,
+    "average_rating": "0",
+    "review_count": 0,
+    "prices": {
+      "price": "546000",
+      "regular_price": "650000",
+      "price_range": null,
+      "currency_code": "IRT",
+      "currency_minor_unit": 0
+    }
+  }
+]

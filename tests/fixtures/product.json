@@ -1,0 +1,58 @@
+{
+  "id": 6104980,
+  "name": "شامپو بدن کرمی هلو و انبه کامان 500 میلی لیتر",
+  "permalink": "https://mosbatesabz.com/product/comeon-deodorant-body-wash/",
+  "type": "simple",
+  "is_in_stock": true,
+  "is_purchasable": true,
+  "on_sale": true,
+  "average_rating": "0",
+  "review_count": 0,
+  "prices": {
+    "price": "780500",
+    "regular_price": "988000",
+    "price_range": null,
+    "currency_code": "IRT",
+    "currency_minor_unit": 0
+  },
+  "sku": "6104980",
+  "categories": [
+    {
+      "id": 63825,
+      "name": "شامپو بدن"
+    }
+  ],
+  "brands": [],
+  "attributes": [
+    {
+      "name": "برند",
+      "taxonomy": "pa_brand",
+      "terms": [
+        {
+          "name": "کامان (Come'On)"
+        }
+      ]
+    },
+    {
+      "name": "کارایی",
+      "taxonomy": "pa_karaei",
+      "terms": [
+        {
+          "name": "انرژی بخش"
+        },
+        {
+          "name": "شوینده بدن"
+        }
+      ]
+    },
+    {
+      "name": "نوع پوست",
+      "taxonomy": "pa_noe-pust",
+      "terms": [
+        {
+          "name": "انواع پوست"
+        }
+      ]
+    }
+  ]
+}

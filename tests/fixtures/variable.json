@@ -1,0 +1,78 @@
+{
+  "id": 1153836,
+  "name": "شامپو موهای نرمال اولترا نوریش الارو",
+  "permalink": "https://mosbatesabz.com/product/ellaro-ultra-nourish-shampoo-for-normal-hair/",
+  "type": "variable",
+  "is_in_stock": true,
+  "is_purchasable": true,
+  "on_sale": true,
+  "average_rating": "4.29",
+  "review_count": 7,
+  "prices": {
+    "price": "4700",
+    "regular_price": "4700",
+    "price_range": {
+      "min_amount": "4700",
+      "max_amount": "439400"
+    },
+    "currency_code": "IRT",
+    "currency_minor_unit": 0
+  },
+  "sku": "1153836",
+  "categories": [
+    {
+      "id": 63598,
+      "name": "شامپو موی معمولی"
+    }
+  ],
+  "brands": [],
+  "attributes": [
+    {
+      "name": "برند",
+      "taxonomy": "pa_brand",
+      "terms": [
+        {
+          "name": "الارو (Ellaro)"
+        }
+      ]
+    },
+    {
+      "name": "عصاره",
+      "taxonomy": "pa_osare",
+      "terms": [
+        {
+          "name": "رزماری"
+        }
+      ]
+    },
+    {
+      "name": "نوع مو",
+      "taxonomy": "pa_noe-mu",
+      "terms": [
+        {
+          "name": "موی معمولی"
+        }
+      ]
+    }
+  ],
+  "variations": [
+    {
+      "id": 1729723,
+      "attributes": [
+        {
+          "name": "مقدار",
+          "value": "50ml"
+        }
+      ]
+    },
+    {
+      "id": 1729724,
+      "attributes": [
+        {
+          "name": "مقدار",
+          "value": "450ml"
+        }
+      ]
+    }
+  ]
+}
